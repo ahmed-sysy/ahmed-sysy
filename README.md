@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ahmed Sysy
 
-<!--
-**ahmed-sysy/ahmed-sysy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Content Creator, Creative Director & System Builder**  
+Founder of **AI Content Creation Academy** · Creator of **The AI Expert Content System**
 
-Here are some ideas to get you started:
+I design complete, repeatable **AI content production workflows, reusable agent skills, and video systems** that help experts, educators, coaches, and creators turn their knowledge into professional content consistently.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I Build & Share Here
+- **Reusable AI Skills & Workflows** — Structured, production-tested skills for scripting, creative direction, storyboarding, and video editing.
+- **AI Video & Motion Production Systems** — Practical pipelines combining AI tools, visual storytelling, and automation.
+- **Workflow-First Education** — Systems built from real production work, focused on clarity, repeatability, and quality.
+
+### Core Focus
+`AI Content Creation` · `Creative Direction` · `AI Video Production` · `Digital Twins` · `Agent Skills` · `Content Systems`
+
+---
+
+### Links
+- **Website:** [ahmedsysy.com](https://ahmedsysy.com)
+- **Flagship Program:** [The AI Expert Content System](https://www.sysycourse.online/)
+- **Facebook:** [facebook.com/Ahmedsysy0](https://facebook.com/Ahmedsysy0)
